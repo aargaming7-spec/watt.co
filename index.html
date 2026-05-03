@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INKCRAFT — Custom Merchandise Studio</title>
+
+  <!-- Google Fonts: Syne (display) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+
+  <!-- Lucide Icons via CDN -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== CURSOR FOLLOWER ===== -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ===== HEADER / NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <!-- Logo -->
+      <a href="#home" class="nav-logo" data-nav="home">
+        <span class="logo-icon">✦</span> INKCRAFT
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="nav-links" id="navLinks">
+        <a href="#home"      class="nav-link active" data-nav="home">Home</a>
+        <a href="#produk"    class="nav-link" data-nav="produk">Produk</a>
+        <a href="#order"     class="nav-link" data-nav="order">Custom Order</a>
+        <a href="#portfolio" class="nav-link" data-nav="portfolio">Portfolio</a>
+        <a href="#kontak"    class="nav-link" data-nav="kontak">Kontak</a>
+      </nav>
+
+      <!-- CTA Button -->
+      <a href="https://wa.me/6281234567890?text=Halo%20INKCRAFT%2C%20saya%20mau%20order%20custom%20merch!"
+         class="btn btn-primary btn-sm nav-cta" target="_blank" rel="noopener">
+        Pesan Sekarang
+      </a>
+
+      <!-- Hamburger (mobile) -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== MOBILE MENU OVERLAY ===== -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu-inner">
+      <a href="#home"      class="mobile-link" data-nav="home">Home</a>
+      <a href="#produk"    class="mobile-link" data-nav="produk">Produk</a>
+      <a href="#order"     class="mobile-link" data-nav="order">Custom Order</a>
+      <a href="#portfolio" class="mobile-link" data-nav="portfolio">Portfolio</a>
+      <a href="#kontak"    class="mobile-link" data-nav="kontak">Kontak</a>
+      <a href="https://wa.me/6281234567890?text=Halo%20INKCRAFT%2C%20saya%20mau%20order%20custom%20merch!"
+         class="btn btn-primary mt-1" target="_blank" rel="noopener">
+        Pesan Sekarang
+      </a>
+    </div>
+  </div>
+
+  <!-- ===== SECTION 1: HOME / HERO ===== -->
+  <section class="hero" id="home">
+    <!-- Decorative background grid -->
+    <div class="hero-grid" aria-hidden="true"></div>
+
+    <!-- Floating accent blobs -->
+    <div class="blob blob-1" aria-hidden="true"></div>
+    <div class="blob blob-2" aria-hidden="true"></div>
+
+    <div class="hero-content container">
+      <!-- Badge pill -->
+      <div class="hero-badge fade-up">
+        <span class="badge-dot"></span> Custom Merchandise Studio
+      </div>
+
+      <!-- Headline -->
+      <h1 class="hero-title fade-up delay-1">
+        Wujudkan <br />
+        <span class="text-accent">Identitas</span> <br />
+        Brandmu.
+      </h1>
+
+      <!-- Subtitle -->
+      <p class="hero-sub fade-up delay-2">
+        Kaos, hoodie, tote bag, mug, hingga stiker — semuanya bisa di-custom
+        sesuai desain kamu. Kualitas premium, harga terjangkau.
+      </p>
+
+      <!-- CTA Buttons -->
+      <div class="hero-cta fade-up delay-3">
+        <a href="#order" class="btn btn-primary btn-lg">
+          Mulai Custom Order
+          <i data-lucide="arrow-right" class="btn-icon"></i>
+        </a>
+        <a href="#portfolio" class="btn btn-ghost btn-lg">
+          Lihat Portfolio
+        </a>
+      </div>
+
+      <!-- Stats bar -->
+      <div class="hero-stats fade-up delay-4">
+        <div class="stat">
+          <span class="stat-num">500+</span>
+          <span class="stat-label">Order Selesai</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat">
+          <span class="stat-num">50+</span>
+          <span class="stat-label">Brand Partner</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat">
+          <span class="stat-num">5★</span>
+          <span class="stat-label">Rating Pelanggan</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero visual / mockup right side -->
+    <div class="hero-visual fade-right">
+      <div class="hero-card-stack">
+        <div class="hero-card card-back">
+          <img src="https://placehold.co/320x380/1a1a1a/ffffff?text=HOODIE+CUSTOM" alt="Hoodie Custom" />
+        </div>
+        <div class="hero-card card-front">
+          <img src="https://placehold.co/320x380/f4e04d/1a1a1a?text=KAOS+CUSTOM" alt="Kaos Custom" />
+          <div class="card-label">
+            <span class="card-label-tag">Bestseller</span>
+            <p>Kaos Custom DTF</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-hint" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 2: ABOUT STRIP ===== -->
+  <section class="about-strip">
+    <div class="container about-strip-inner">
+      <div class="about-text fade-up">
+        <h2>Tentang INKCRAFT</h2>
+        <p>
+          INKCRAFT adalah studio merchandise custom yang berdiri sejak 2020.
+          Kami melayani perorangan, komunitas, startup, hingga brand besar.
+          Setiap produk dikerjakan dengan teknologi cetak terkini —
+          DTF, sublimasi, sablon manual — untuk hasil yang tahan lama dan tajam.
+        </p>
+        <p>
+          Dari satu pieces hingga ribuan, kami siap handle semua kebutuhan merch
+          kamu dengan turnaround cepat dan komunikasi yang responsif.
+        </p>
+      </div>
+      <div class="about-features fade-up delay-1">
+        <div class="feature-item">
+          <i data-lucide="zap" class="feature-icon"></i>
+          <div>
+            <strong>Proses Cepat</strong>
+            <p>Ready dalam 3–7 hari kerja setelah desain disetujui</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <i data-lucide="shield-check" class="feature-icon"></i>
+          <div>
+            <strong>Kualitas Terjamin</strong>
+            <p>Material premium dengan garansi kepuasan pelanggan</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <i data-lucide="palette" class="feature-icon"></i>
+          <div>
+            <strong>Desain Bebas</strong>
+            <p>Upload desain sendiri atau konsultasi dengan tim kami</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <i data-lucide="package" class="feature-icon"></i>
+          <div>
+            <strong>MOQ Fleksibel</strong>
+            <p>Minimum order rendah, cocok untuk perorangan & komunitas</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 3: PRODUK / LAYANAN ===== -->
+  <section class="produk" id="produk">
+    <div class="container">
+      <!-- Section heading -->
+      <div class="section-header fade-up">
+        <span class="section-tag">Layanan Kami</span>
+        <h2 class="section-title">Produk yang Bisa <span class="text-accent">Di-Custom</span></h2>
+        <p class="section-sub">Pilih jenis produk yang ingin kamu custom. Semua bisa disesuaikan dengan desain, warna, dan ukuranmu.</p>
+      </div>
+
+      <!-- Product grid — populated by JS -->
+      <div class="product-grid" id="productGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 4: CUSTOM ORDER FORM ===== -->
+  <section class="order-section" id="order">
+    <div class="container order-inner">
+
+      <!-- Left: info panel -->
+      <div class="order-info fade-up">
+        <span class="section-tag">Custom Order</span>
+        <h2 class="section-title">Yuk, Buat <span class="text-accent">Merch</span><br />Impianmu!</h2>
+        <p>Isi form di sebelah kanan dengan detail order kamu. Tim kami akan menghubungi dalam 1×24 jam untuk konfirmasi dan estimasi harga.</p>
+
+        <div class="order-steps">
+          <div class="order-step">
+            <div class="step-num">01</div>
+            <div>
+              <strong>Isi Form Order</strong>
+              <p>Lengkapi data diri dan detail produk yang diinginkan</p>
+            </div>
+          </div>
+          <div class="order-step">
+            <div class="step-num">02</div>
+            <div>
+              <strong>Upload Desain</strong>
+              <p>Kirim file desain (AI, PNG, JPG) dengan resolusi tinggi</p>
+            </div>
+          </div>
+          <div class="order-step">
+            <div class="step-num">03</div>
+            <div>
+              <strong>Konfirmasi & Produksi</strong>
+              <p>Tim kami akan approve desain sebelum masuk produksi</p>
+            </div>
+          </div>
+          <div class="order-step">
+            <div class="step-num">04</div>
+            <div>
+              <strong>Terima Produk</strong>
+              <p>Produk dikirim ke seluruh Indonesia atau bisa COD Bandung</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: form card -->
+      <div class="order-form-card fade-up delay-1">
+        <form id="orderForm" class="order-form" novalidate>
+
+          <!-- Nama -->
+          <div class="form-group">
+            <label for="nama">Nama Lengkap <span class="required">*</span></label>
+            <div class="input-wrap">
+              <i data-lucide="user" class="input-icon"></i>
+              <input type="text" id="nama" name="nama" placeholder="Contoh: Rizky Aditya" required />
+            </div>
+            <span class="field-error" id="errNama"></span>
+          </div>
+
+          <!-- Email / No HP -->
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email <span class="required">*</span></label>
+              <div class="input-wrap">
+                <i data-lucide="mail" class="input-icon"></i>
+                <input type="email" id="email" name="email" placeholder="kamu@email.com" required />
+              </div>
+              <span class="field-error" id="errEmail"></span>
+            </div>
+            <div class="form-group">
+              <label for="phone">No. HP / WA <span class="required">*</span></label>
+              <div class="input-wrap">
+                <i data-lucide="phone" class="input-icon"></i>
+                <input type="tel" id="phone" name="phone" placeholder="08xxxxxxxxxx" required />
+              </div>
+              <span class="field-error" id="errPhone"></span>
+            </div>
+          </div>
+
+          <!-- Jenis Produk -->
+          <div class="form-group">
+            <label for="produkSelect">Jenis Produk <span class="required">*</span></label>
+            <div class="input-wrap select-wrap">
+              <i data-lucide="package" class="input-icon"></i>
+              <select id="produkSelect" name="produk" required>
+                <option value="">-- Pilih produk --</option>
+                <option value="kaos">Kaos</option>
+                <option value="hoodie">Hoodie</option>
+                <option value="tote-bag">Tote Bag</option>
+                <option value="mug">Mug</option>
+                <option value="stiker">Stiker</option>
+              </select>
+              <i data-lucide="chevron-down" class="select-arrow"></i>
+            </div>
+            <span class="field-error" id="errProduk"></span>
+          </div>
+
+          <!-- Jumlah -->
+          <div class="form-group">
+            <label for="jumlah">Jumlah (pcs) <span class="required">*</span></label>
+            <div class="input-wrap">
+              <i data-lucide="hash" class="input-icon"></i>
+              <input type="number" id="jumlah" name="jumlah" placeholder="Min. 1 pcs" min="1" required />
+            </div>
+            <span class="field-error" id="errJumlah"></span>
+          </div>
+
+          <!-- Upload Desain -->
+          <div class="form-group">
+            <label>Upload Desain</label>
+            <div class="upload-area" id="uploadArea">
+              <i data-lucide="upload-cloud" class="upload-icon"></i>
+              <p>Drag & drop file di sini, atau <span class="upload-link">klik untuk pilih</span></p>
+              <small>Format: AI, PNG, JPG, PDF — Maks. 10 MB</small>
+              <input type="file" id="fileInput" name="desain" accept=".ai,.png,.jpg,.jpeg,.pdf" hidden />
+            </div>
+            <div class="file-preview" id="filePreview" style="display:none">
+              <i data-lucide="file-check" class="file-icon"></i>
+              <span id="fileName"></span>
+              <button type="button" class="remove-file" id="removeFile">×</button>
+            </div>
+          </div>
+
+          <!-- Catatan -->
+          <div class="form-group">
+            <label for="catatan">Catatan Tambahan</label>
+            <div class="input-wrap">
+              <textarea id="catatan" name="catatan" rows="3"
+                placeholder="Ceritakan detail order kamu: warna, ukuran, teknik cetak, dll."></textarea>
+            </div>
+          </div>
+
+          <!-- Submit -->
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary btn-lg btn-full">
+              <i data-lucide="send" class="btn-icon"></i>
+              Kirim Order
+            </button>
+            <a href="https://wa.me/6281234567890?text=Halo%20INKCRAFT%2C%20saya%20mau%20tanya%20tentang%20custom%20merch!"
+               class="btn btn-whatsapp btn-lg btn-full" target="_blank" rel="noopener">
+              <i data-lucide="message-circle" class="btn-icon"></i>
+              Chat WhatsApp Langsung
+            </a>
+          </div>
+
+        </form>
+
+        <!-- Success state (hidden by default) -->
+        <div class="form-success" id="formSuccess" style="display:none">
+          <div class="success-icon">✦</div>
+          <h3>Order Terkirim!</h3>
+          <p>Terima kasih, <strong id="successName"></strong>! Tim kami akan segera menghubungimu di nomor yang tercantum.</p>
+          <a href="https://wa.me/6281234567890?text=Halo%20INKCRAFT%2C%20saya%20baru%20kirim%20form%20order!"
+             class="btn btn-whatsapp btn-lg" target="_blank" rel="noopener">
+            Lanjut Chat WA
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== SECTION 5: PORTFOLIO ===== -->
+  <section class="portfolio" id="portfolio">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-tag">Portfolio</span>
+        <h2 class="section-title">Hasil Karya <span class="text-accent">Terbaik</span> Kami</h2>
+        <p class="section-sub">Beberapa project custom merchandise yang telah kami kerjakan untuk berbagai klien.</p>
+      </div>
+
+      <!-- Filter buttons -->
+      <div class="portfolio-filter fade-up delay-1" id="portfolioFilter">
+        <button class="filter-btn active" data-filter="all">Semua</button>
+        <button class="filter-btn" data-filter="kaos">Kaos</button>
+        <button class="filter-btn" data-filter="hoodie">Hoodie</button>
+        <button class="filter-btn" data-filter="tote-bag">Tote Bag</button>
+        <button class="filter-btn" data-filter="mug">Mug</button>
+        <button class="filter-btn" data-filter="stiker">Stiker</button>
+      </div>
+
+      <!-- Portfolio grid — populated by JS -->
+      <div class="portfolio-grid" id="portfolioGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 6: TESTIMONIAL ===== -->
+  <section class="testimonial">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-tag">Testimoni</span>
+        <h2 class="section-title">Kata Mereka Tentang <span class="text-accent">INKCRAFT</span></h2>
+      </div>
+      <div class="testi-grid fade-up delay-1" id="testiGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 7: KONTAK ===== -->
+  <section class="kontak" id="kontak">
+    <div class="container kontak-inner">
+
+      <div class="kontak-text fade-up">
+        <span class="section-tag">Kontak</span>
+        <h2 class="section-title">Hubungi <span class="text-accent">Kami</span></h2>
+        <p>Punya pertanyaan? Atau ingin diskusi project lebih lanjut? Jangan ragu untuk reach out!</p>
+
+        <div class="contact-cards">
+          <!-- WhatsApp -->
+          <a href="https://wa.me/6281234567890" target="_blank" rel="noopener" class="contact-card">
+            <div class="contact-card-icon wa-icon">
+              <i data-lucide="message-circle"></i>
+            </div>
+            <div>
+              <strong>WhatsApp</strong>
+              <span>+62 812-3456-7890</span>
+            </div>
+            <i data-lucide="arrow-up-right" class="contact-arrow"></i>
+          </a>
+
+          <!-- Instagram -->
+          <a href="https://instagram.com/inkcraft.studio" target="_blank" rel="noopener" class="contact-card">
+            <div class="contact-card-icon ig-icon">
+              <i data-lucide="instagram"></i>
+            </div>
+            <div>
+              <strong>Instagram</strong>
+              <span>@inkcraft.studio</span>
+            </div>
+            <i data-lucide="arrow-up-right" class="contact-arrow"></i>
+          </a>
+
+          <!-- Email -->
+          <a href="mailto:halo@inkcraft.studio" class="contact-card">
+            <div class="contact-card-icon email-icon">
+              <i data-lucide="mail"></i>
+            </div>
+            <div>
+              <strong>Email</strong>
+              <span>halo@inkcraft.studio</span>
+            </div>
+            <i data-lucide="arrow-up-right" class="contact-arrow"></i>
+          </a>
+
+          <!-- Lokasi -->
+          <div class="contact-card no-link">
+            <div class="contact-card-icon loc-icon">
+              <i data-lucide="map-pin"></i>
+            </div>
+            <div>
+              <strong>Lokasi</strong>
+              <span>Bandung, Jawa Barat</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Jam operasional -->
+        <div class="hours-box">
+          <i data-lucide="clock" class="hours-icon"></i>
+          <div>
+            <strong>Jam Operasional</strong>
+            <p>Senin – Sabtu: 09.00 – 21.00 WIB</p>
+            <p>Minggu: 10.00 – 17.00 WIB</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Big CTA card -->
+      <div class="kontak-cta-card fade-up delay-1">
+        <div class="cta-card-inner">
+          <span class="cta-accent-text">Siap Order?</span>
+          <h3>Mulai Custom <br />Merch Sekarang</h3>
+          <p>Konsultasi gratis, tanpa komitmen. Tim kami siap bantu kamu dari awal sampai produk jadi.</p>
+          <a href="https://wa.me/6281234567890?text=Halo%20INKCRAFT%2C%20saya%20mau%20konsultasi%20custom%20merch!"
+             class="btn btn-dark btn-lg" target="_blank" rel="noopener">
+            <i data-lucide="message-circle" class="btn-icon"></i>
+            Chat Sekarang
+          </a>
+          <a href="#order" class="btn btn-outline-dark btn-lg">
+            Isi Form Order
+          </a>
+        </div>
+        <!-- Decorative elements -->
+        <div class="cta-deco-1" aria-hidden="true">✦</div>
+        <div class="cta-deco-2" aria-hidden="true">◆</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="nav-logo">
+          <span class="logo-icon">✦</span> INKCRAFT
+        </a>
+        <p>Studio merchandise custom terpercaya untuk brand, komunitas, dan individu di seluruh Indonesia.</p>
+        <div class="footer-social">
+          <a href="https://instagram.com/inkcraft.studio" target="_blank" rel="noopener" aria-label="Instagram">
+            <i data-lucide="instagram"></i>
+          </a>
+          <a href="https://wa.me/6281234567890" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <i data-lucide="message-circle"></i>
+          </a>
+          <a href="mailto:halo@inkcraft.studio" aria-label="Email">
+            <i data-lucide="mail"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#produk">Produk</a></li>
+          <li><a href="#order">Custom Order</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Produk</h4>
+        <ul>
+          <li><a href="#order">Kaos Custom</a></li>
+          <li><a href="#order">Hoodie Custom</a></li>
+          <li><a href="#order">Tote Bag Custom</a></li>
+          <li><a href="#order">Mug Custom</a></li>
+          <li><a href="#order">Stiker Custom</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Info</h4>
+        <ul>
+          <li><a href="#">Cara Order</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Cek Ongkir</a></li>
+          <li><a href="#">Kebijakan Privasi</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 INKCRAFT Studio. Dibuat dengan ♥ di Bandung.</p>
+      <p>Website ini dibuat untuk keperluan tugas kuliah Komunikasi Multimedia.</p>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button class="back-to-top" id="backToTop" aria-label="Kembali ke atas">
+    <i data-lucide="arrow-up"></i>
+  </button>
+
+  <!-- Main Script -->
+  <script src="script.js"></script>
+</body>
+</html>
